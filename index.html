@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>$NARPE — Ride the Meme Wave</title>
+
+  <!-- Fonts + Tailwind -->
+  <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            narpe: { teal:'#16c7be', deep:'#0b1833', gold:'#ffd75e', ice:'#e6f7f7', violet:'#7b61ff', sky:'#4ab3f4' }
+          },
+          fontFamily: {
+            display:['Luckiest Guy','system-ui','sans-serif'],
+            sans:['Inter','system-ui','sans-serif']
+          },
+          dropShadow: {
+            cartoon: '0 3px 0 rgba(0,0,0,.45)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Social share -->
+  <meta property="og:title" content="$NARPE — Ride the Meme Wave">
+  <meta property="og:description" content="The Meme Narwhal of Abstract. Weekly game comps, giveaways, collabs, and an NFT collection.">
+  <meta property="og:image" content="OG_IMAGE_1200x630.png"><!-- TODO: replace -->
+  <meta name="theme-color" content="#16c7be">
+
+  <style>
+    .headline-outline{
+      text-shadow:2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000,-2px -2px 0 #000
+    }
+    .section-card{
+      background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.04));
+      border: 1px solid rgba(255,255,255,.15);
+    }
+  </style>
+</head>
+<body class="bg-narpe-deep text-white font-sans">
+  <!-- HERO -->
+  <header class="relative overflow-hidden">
+    <div class="absolute inset-0 opacity-30 pointer-events-none"
+      style="background:
+        radial-gradient(900px 480px at 70% 20%, rgba(22,199,190,.55), transparent 60%),
+        radial-gradient(700px 360px at 20% 80%, rgba(123,97,255,.35), transparent 60%);">
+    </div>
+
+    <div class="relative max-w-6xl mx-auto px-4 py-14 lg:py-20 grid lg:grid-cols-2 gap-10 items-center">
+      <!-- Title + CTAs -->
+      <div>
+        <h1 class="font-display text-5xl sm:text-6xl leading-tight headline-outline">
+          Ride the Meme Wave
+          <span class="block text-narpe-teal drop-shadow-cartoon">$NARPE on Abstract</span>
+        </h1>
+
+        <p class="mt-5 text-lg text-white/90">
+          The Meme Narwhal of Abstract — built for culture, speed and community. Minimal promises, maximum fun.
+        </p>
+
+        <!-- Key CTAs -->
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href="YOUR_DEXSCREENER_LINK" class="px-5 py-3 rounded-xl bg-narpe-teal text-narpe-deep font-extrabold drop-shadow-cartoon hover:scale-[1.02] transition">DEXScreener</a>
+          <a href="YOUR_TWITTER_LINK" class="px-5 py-3 rounded-xl bg-white/10 border border-white/15 hover:bg-white/15 transition">Twitter / X</a>
+          <a href="YOUR_TELEGRAM_LINK" class="px-5 py-3 rounded-xl bg-white/10 border border-white/15 hover:bg-white/15 transition">Telegram</a>
+        </div>
+
+        <!-- Chain + CA -->
+        <div class="mt-6 space-y-2">
+          <div class="text-sm text-white/80">Chain: <span class="font-semibold text-white">Abstract</span></div>
+          <div class="text-sm text-white/80">
+            Contract (CA): <code id="ca" class="bg-black/40 px-2 py-1 rounded border border-white/10">TBA</code>
+            <button onclick="copyCA()" class="ml-2 text-xs px-3 py-1.5 rounded bg-narpe-gold text-black font-bold hover:opacity-90 transition">Copy</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual -->
+      <div class="relative">
+        <!-- Replace with your main visual -->
+        <img src="YOUR_HERO.png" alt="Narwhal hero" class="w-full rounded-2xl border border-white/10 shadow-2xl object-cover">
+      </div>
+    </div>
+  </header>
+
+  <!-- THE LEGEND -->
+  <section id="legend" class="max-w-6xl mx-auto px-4 py-12 lg:py-16">
+    <h2 class="font-display text-3xl sm:text-4xl mb-4 text-narpe-sky">The Legend</h2>
+    <div class="section-card rounded-2xl p-6">
+      <p class="text-white/90">
+        In a frozen world ruled by penguins, one narwhal broke the ice. <span class="font-semibold">$NARPE</span> is the fearless spearhead of Abstract’s banquise meta — a meme-born icon blending humor, chaos, and community energy.
+      </p>
+    </div>
+  </section>
+
+  <!-- WHAT MAKES DIFFERENT -->
+  <section id="features" class="max-w-6xl mx-auto px-4 py-12 lg:py-16">
+    <h2 class="font-display text-3xl sm:text-4xl mb-6 text-narpe-sky">What Makes $NARPE Different</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="section-card rounded-2xl p-6">
+        <div class="text-narpe-gold font-extrabold mb-2">Weekly Game Comps</div>
+        <p class="text-white/85 text-sm">A light, addictive mini-game. Every week, top players earn giveaways and public shout-outs.</p>
+      </div>
+
+      <div class="section-card rounded-2xl p-6">
+        <div class="text-narpe-gold font-extrabold mb-2">Collabs & Events</div>
+        <p class="text-white/85 text-sm">Cross-project moments with Abstract creators, themed challenges and meme raids that flood timelines.</p>
+      </div>
+
+      <div class="section-card rounded-2xl p-6">
+        <div class="text-narpe-gold font-extrabold mb-2">NFT Collection</div>
+        <p class="text-white/85 text-sm">A limited set capturing iconic scenes from the narwhal’s journey — built to extend the lore and the brand.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUTURE WAVE -->
+  <section id="future" class="max-w-6xl mx-auto px-4 py-12 lg:py-16">
+    <h2 class="font-display text-3xl sm:text-4xl mb-4 text-narpe-sky">The Future Wave</h2>
+    <div class="section-card rounded-2xl p-6">
+      <p class="text-white/90">
+        We grow by shipping: weekly game cycles, creative collabs, and a focused NFT drop. Every move, every post, every drop writes a new chapter in the $NARPE story.
+      </p>
+    </div>
+  </section>
+
+  <!-- JOIN THE POD -->
+  <section id="join" class="max-w-6xl mx-auto px-4 py-12 lg:py-16">
+    <h2 class="font-display text-3xl sm:text-4xl mb-4 text-narpe-sky">Join the Pod</h2>
+    <div class="section-card rounded-2xl p-6">
+      <p class="text-white/90">
+        Minimal promises. Maximum fun. Pure Abstract energy. Be part of the ride, share the memes, and let’s take $NARPE where no narwhal has gone before.
+      </p>
+
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href="YOUR_DEXSCREENER_LINK" class="px-5 py-3 rounded-xl bg-narpe-teal text-narpe-deep font-extrabold drop-shadow-cartoon hover:scale-[1.02] transition">DEXScreener</a>
+        <a href="YOUR_TWITTER_LINK" class="px-5 py-3 rounded-xl bg-white/10 border border-white/15 hover:bg-white/15 transition">Twitter / X</a>
+        <a href="YOUR_TELEGRAM_LINK" class="px-5 py-3 rounded-xl bg-white/10 border border-white/15 hover:bg-white/15 transition">Telegram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY (optional) -->
+  <section id="visuals" class="max-w-6xl mx-auto px-4 py-12 lg:py-16">
+    <h2 class="font-display text-3xl sm:text-4xl mb-6 text-narpe-sky">Visuals</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <img src="VISUAL_1.png" class="rounded-xl border border-white/10" alt="visual 1">
+      <img src="VISUAL_2.png" class="rounded-xl border border-white/10" alt="visual 2">
+      <img src="VISUAL_3.png" class="rounded-xl border border-white/10" alt="visual 3">
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="mt-10 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-white/60 text-sm">© <span id="year"></span> NARPE • Not financial advice</p>
+      <div class="flex gap-3">
+        <a href="YOUR_TWITTER_LINK" class="text-white/80 hover:text-white">Twitter</a>
+        <a href="YOUR_TELEGRAM_LINK" class="text-white/80 hover:text-white">Telegram</a>
+        <a href="YOUR_DEXSCREENER_LINK" class="text-white/80 hover:text-white">DEXScreener</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function copyCA(){
+      const el = document.getElementById('ca');
+      const txt = el.textContent.trim();
+      navigator.clipboard.writeText(txt).then(()=>{
+        el.insertAdjacentHTML('afterend','<span class="ml-2 text-xs text-white/70">Copied!</span>');
+        setTimeout(()=>{ const s = el.parentElement.querySelector('span.text-xs'); if(s) s.remove(); },1200);
+      });
+    }
+  </script>
+</body>
+</html>
